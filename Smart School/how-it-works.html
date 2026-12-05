@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>How It Works • Smart School Assistant</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<button class="site-menu-btn" type="button" onclick="toggleSite()" aria-label="Open menu">☰</button>
+<div class="site-scrim" id="siteScrim" onclick="toggleSite(false)"></div>
+
+<aside class="site-sidebar" id="siteSidebar">
+  <a class="site-brand" href="index.html"><span class="site-brand-icon">🎓</span> Smart School</a>
+  <nav class="site-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="features.html">✨ Features</a>
+    <a href="portals.html">🎓 Portals</a>
+    <a href="how-it-works.html" class="active" aria-current="page">🧭 How It Works</a>
+  </nav>
+  <div class="site-side-bottom">
+    <button class="site-theme" type="button" onclick="toggleSiteTheme()">🌙 Dark / Light</button>
+    <a class="site-login" href="app.html">🔐 Login</a>
+  </div>
+</aside>
+
+<main class="site-main">
+ <section class="intro-section" id="introHow">
+  <div class="intro-section-head"><h2>How the experience works</h2><p>A simple flow keeps the app protected while making the first visit informative.</p></div>
+  <div class="intro-flow">
+   <div class="intro-step"><b>1</b><h3>Discover</h3><p>Read about the purpose, tools and portals on these pages.</p></div>
+   <div class="intro-step"><b>2</b><h3>Login</h3><p>Use the Login button in the sidebar to open the authentication screen.</p></div>
+   <div class="intro-step"><b>3</b><h3>Choose Portal</h3><p>Select Student, Teacher or Admin and authenticate to enter the app.</p></div>
+   <div class="intro-step"><b>4</b><h3>Start Learning</h3><p>Use the dashboard and tools to organize school work and track progress.</p></div>
+  </div>
+ </section>
+ <footer class="intro-footer">© 2026 Smart School Assistant • Learn smarter. Stay organized. Keep progressing.</footer>
+</main>
+
+<div class="read-aloud-bar" aria-label="Read aloud controls">
+ <span id="raStatus">🔊 Read Aloud</span><button type="button" onclick="readAloud()">▶ Read</button><button type="button" class="secondary" onclick="stopReadAloud()">⏹ Stop</button>
+</div>
+<script src="translations.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

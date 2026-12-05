@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Features • Smart School Assistant</title>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<button class="site-menu-btn" type="button" onclick="toggleSite()" aria-label="Open menu">☰</button>
+<div class="site-scrim" id="siteScrim" onclick="toggleSite(false)"></div>
+
+<aside class="site-sidebar" id="siteSidebar">
+  <a class="site-brand" href="index.html"><span class="site-brand-icon">🎓</span> Smart School</a>
+  <nav class="site-links">
+    <a href="index.html">🏠 Home</a>
+    <a href="features.html" class="active" aria-current="page">✨ Features</a>
+    <a href="portals.html">🎓 Portals</a>
+    <a href="how-it-works.html">🧭 How It Works</a>
+  </nav>
+  <div class="site-side-bottom">
+    <button class="site-theme" type="button" onclick="toggleSiteTheme()">🌙 Dark / Light</button>
+    <a class="site-login" href="app.html">🔐 Login</a>
+  </div>
+</aside>
+
+<main class="site-main">
+ <section class="intro-section" id="introFeatures">
+  <div class="intro-section-head"><h2>Powerful features, clearly organized</h2><p>Everything already available in your Smart School Assistant is introduced below so visitors understand the app before entering it.</p></div>
+  <div class="intro-features">
+   <div class="intro-feature"><div class="intro-feature-icon">🏠</div><h3>Smart Dashboard</h3><p>See average marks, study time, homework progress, XP level, attendance, pending tasks, upcoming exams, resources and today's priorities at a glance.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📊</div><h3>Marks Calculator</h3><p>Add subjects, marks and maximum marks to calculate total, average, percentage, progress and grade automatically.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📋</div><h3>Marks Record</h3><p>Students can maintain separate records for tests, examinations and term results with percentage and grade calculations.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📝</div><h3>Homework Manager</h3><p>Add subject, homework title and deadline, mark work complete, track pending work.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📅</div><h3>Attendance</h3><p>Teachers record attendance for students. Present is the default; teachers can mark Absent or Holiday. Students can view their attendance history.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🗓️</div><h3>Smart Calendar</h3><p>View homework, exams and attendance together in a monthly calendar with today's date highlighted.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🎯</div><h3>Exam Countdown</h3><p>Add upcoming exams and instantly see how many days remain, helping students prepare before deadlines.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📚</div><h3>Study Resources</h3><p>Save notes, videos, practice materials and websites with subjects, search and quick open links.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🧠</div><h3>Quiz Zone</h3><p>Practice with multiple-choice questions, receive instant feedback, track quiz attempts.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🗂️</div><h3>Smart Flashcards</h3><p>Create question-and-answer cards, flip them, move between cards and shuffle them for active recall practice.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🚀</div><h3>Study Hub</h3><p>A quick command center with calculator, flashcards, focus mode, study tips, daily goals and study snapshots.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🎯</div><h3>Focus Mode</h3><p>Use a distraction-free 25-minute focus sprint with start, pause and reset controls plus keyboard shortcuts.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">⏱️</div><h3>Study Timer</h3><p>Run study and break sessions, customize minutes, count completed sessions and gain study progress.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🧮</div><h3>Calculator</h3><p>Perform arithmetic, percentages, decimals, sign changes and keyboard-based calculations.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📈</div><h3>Progress Dashboard</h3><p>Review total study minutes, completed homework, quiz attempts and subject performance visually.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📅</div><h3>Smart Timetable</h3><p>View the weekly timetable, edit subjects and identify the current scheduled period.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">👤</div><h3>Student Profile</h3><p>Store student details and display a digital student ID card with class, roll number, school and level.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🔔</div><h3>Notifications</h3><p>Receive in-app reminders for homework, exams and attendance, with optional browser alerts.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">💾</div><h3>Backup & Import</h3><p>Export your dashboard data to JSON and restore it later, helping preserve your work.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">🛡️</div><h3>Admin Control Center</h3><p>Admin tools cover students, teachers, academics, marks, attendance, homework, exams, resources, quizzes, announcements, reports, accounts, security and backups.</p></div>
+   <div class="intro-feature"><div class="intro-feature-icon">📝</div><h3>Teacher Question Papers</h3><p>Teachers can create Topic Tests, Chapter Tests, PA 1–4 and Term 1–2 papers with a live preview and print option.</p></div>
+  </div>
+ </section>
+ <footer class="intro-footer">© 2026 Smart School Assistant • Learn smarter. Stay organized. Keep progressing.</footer>
+</main>
+
+<div class="read-aloud-bar" aria-label="Read aloud controls">
+ <span id="raStatus">🔊 Read Aloud</span><button type="button" onclick="readAloud()">▶ Read</button><button type="button" class="secondary" onclick="stopReadAloud()">⏹ Stop</button>
+</div>
+<script src="translations.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "smart-school",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart School Assistant: static app plus a small shared-data server",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

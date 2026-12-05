@@ -1,0 +1,33 @@
+SMART SCHOOL ON THE SCHOOL NETWORK
+==================================
+
+One computer is the "server computer". Every other laptop opens the app in its browser and they all
+share the same accounts, saved-account tiles and records.
+
+ONE-TIME SETUP (server computer only)
+1. Install Node.js (LTS) from https://nodejs.org
+2. Copy this whole "Smart School" folder to the server computer.
+3. Windows: double-click start-server.bat      Mac/Linux: run ./start-server.sh
+4. If Windows asks about the firewall, click "Allow access" and tick "Private networks".
+5. The window prints addresses like:
+      On this computer:   http://localhost:3000/app.html
+      On other laptops:   http://192.168.1.25:3000/app.html
+
+EVERY OTHER LAPTOP
+- Connect to the same school network / Wi-Fi and open the "On other laptops" address in the browser.
+- Do NOT open app.html from a copied folder: that version keeps its own separate data.
+- Tip: bookmark the address.
+
+THINGS TO KNOW
+- Keep the server window open, and the server computer switched on and connected. If it is off, the app
+  cannot load on other laptops.
+- Your existing accounts: open the app once on the laptop that already has them, from the server address.
+  If the server is still empty, that laptop's data is moved up to it automatically (only the first time).
+- Data is saved in the "data" folder next to server.js (store.json, plus one backup file per day).
+  Back up that folder to keep a copy.
+- Changes from another laptop show within a few seconds.
+- If two laptops change the same record at the same moment, the last change wins.
+- Stays on each laptop only: who is logged in, dark mode and AI keys.
+- Do not put this server on the internet. Anyone who can reach it on the network can read the stored data.
+- Browser alerts (notifications) may be blocked on the other laptops, because the address is not https.
+- To use another port: set PORT=4000 before starting (Windows: set PORT=4000 then node server.js).
